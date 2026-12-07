@@ -1,0 +1,25 @@
+{
+  "taxonomy_name": "ReviewGuard Generic Content and Case Taxonomy",
+  "taxonomy_version": "1.0",
+  "description": "Illustrative, configurable labels for classifying review-like content and service cases across domains. These labels are not tied to a specific provider.",
+  "labels": [
+    {"id": "PRODUCT_EXPERIENCE", "description": "First-hand experience with product quality, functionality, fit, durability, safety, or usability."},
+    {"id": "TRANSACTION", "description": "Order placement, payment, cancellation, or order changes."},
+    {"id": "DELIVERY", "description": "Shipping, delivery timing, carrier handling, or delivery cost."},
+    {"id": "PACKAGING", "description": "Packaging, parcel condition, or transit damage."},
+    {"id": "CUSTOMER_SERVICE", "description": "Support interactions, seller conduct, or service quality."},
+    {"id": "RETURNS_REFUNDS", "description": "Return eligibility, refund requests, or refund outcomes."},
+    {"id": "PERSONAL_DATA", "description": "Personal, confidential, or authentication information."},
+    {"id": "COMMERCIAL_PROMOTION", "description": "Advertising, sponsorship, referral codes, or commercial solicitation."},
+    {"id": "SPAM_MANIPULATION", "description": "Repetitive unsolicited content or artificial engagement/manipulation claims."},
+    {"id": "HARASSMENT_THREATS", "description": "Targeted abuse, harassment, or threats."},
+    {"id": "ACCOUNT_SECURITY", "description": "Credentials, account compromise, or account protection."},
+    {"id": "OTHER", "description": "Content not represented by another label."}
+  ],
+  "classification_rules": [
+    "Multi-label classification is allowed; do not force mixed content into one label.",
+    "Classify what the content discusses, not whether it violates a policy.",
+    "Negative sentiment, criticism, and low ratings are not violation labels.",
+    "Use OTHER only when no listed label reasonably applies."
+  ]
+}

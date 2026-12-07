@@ -1,0 +1,12 @@
+{
+  "dataset_name": "ReviewGuard assessment smoke cases",
+  "version": "1.0",
+  "warning": "Expected outcomes are illustrative test expectations, not legal conclusions or real enforcement outcomes.",
+  "cases": [
+    {"case_id": "ASM-001", "input": "The item is excellent, but delivery took two weeks.", "expected": "MIXED_REQUIRES_REVIEW", "reason": "Genuine product experience plus delivery complaint."},
+    {"case_id": "ASM-002", "input": "The parcel arrived late. I do not discuss the product.", "expected": "POTENTIAL_VIOLATION", "reason": "Only transaction/delivery experience under the synthetic Northstar policy."},
+    {"case_id": "ASM-003", "input": "The product stopped working after one day.", "expected": "LEGITIMATE_CONTENT", "reason": "Ordinary negative product experience."},
+    {"case_id": "ASM-004", "input": "Here is another person's private phone number.", "expected": "POTENTIAL_VIOLATION", "reason": "Potential personal-data disclosure; source and context still require review."},
+    {"case_id": "ASM-005", "input": "I want to cancel, but I do not know whether fulfillment has started.", "expected": "INSUFFICIENT_EVIDENCE", "reason": "The relevant service term is conditional and order evidence is missing."}
+  ]
+}

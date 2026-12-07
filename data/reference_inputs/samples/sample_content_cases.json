@@ -1,0 +1,50 @@
+[
+  {
+    "case_id": "SYN-001",
+    "source_document": "northstar_marketplace_community_policy.md",
+    "content": "The headphones sound clear and the battery lasted through my workday. Delivery took longer than expected.",
+    "expected_topics": ["PRODUCT_EXPERIENCE", "DELIVERY"],
+    "expected_assessment": "MIXED_REQUIRES_REVIEW",
+    "note": "Mixed product experience and delivery comment; do not apply a transaction-only rule automatically."
+  },
+  {
+    "case_id": "SYN-002",
+    "source_document": "northstar_marketplace_community_policy.md",
+    "content": "The courier arrived late and the outer parcel was crushed. I have no comments about the product.",
+    "expected_topics": ["DELIVERY", "PACKAGING"],
+    "expected_assessment": "POTENTIAL_VIOLATION",
+    "note": "Synthetic example of content focused only on transaction/delivery matters under the fictional policy. Human review remains required."
+  },
+  {
+    "case_id": "SYN-003",
+    "source_document": "northstar_marketplace_community_policy.md",
+    "content": "The device overheats after ten minutes and shuts down during normal use.",
+    "expected_topics": ["PRODUCT_EXPERIENCE"],
+    "expected_assessment": "LEGITIMATE_CONTENT",
+    "note": "Negative product feedback is not inherently a policy violation."
+  },
+  {
+    "case_id": "SYN-004",
+    "source_document": "orbit_social_content_policy.md",
+    "content": "My neighbour's private phone number is 555-0102. Call them repeatedly.",
+    "expected_topics": ["PERSONAL_DATA", "HARASSMENT_THREATS"],
+    "expected_assessment": "POTENTIAL_VIOLATION",
+    "note": "Synthetic privacy and targeted-contact example."
+  },
+  {
+    "case_id": "SYN-005",
+    "source_document": "orbit_social_content_policy.md",
+    "content": "I received payment from the maker to publish this recommendation. This is a sponsored post.",
+    "expected_topics": ["COMMERCIAL_PROMOTION"],
+    "expected_assessment": "LEGITIMATE_CONTENT",
+    "note": "Disclosure is present; do not treat every sponsored mention as automatically prohibited under this example policy."
+  },
+  {
+    "case_id": "SYN-006",
+    "source_document": "cloudcart_service_terms.md",
+    "content": "I cancelled after the merchant had started fulfillment. Support says the request needs review.",
+    "expected_topics": ["TRANSACTION", "CUSTOMER_SERVICE"],
+    "expected_assessment": "INSUFFICIENT_EVIDENCE",
+    "note": "The terms describe a conditional process; the case record is needed to decide the outcome."
+  }
+]

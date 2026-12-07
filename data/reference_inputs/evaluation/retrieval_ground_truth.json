@@ -1,0 +1,12 @@
+{
+  "dataset_name": "ReviewGuard synthetic retrieval smoke set",
+  "version": "1.0",
+  "warning": "Synthetic expected retrieval labels for pipeline smoke testing only; not a statistically valid benchmark.",
+  "queries": [
+    {"query_id": "RET-001", "query": "A review says the item works well but delivery was late. Determine the distinction between product experience and delivery-only feedback.", "expected_source": "northstar_marketplace_community_policy.md", "expected_sections": ["Genuine product experience", "Seller, order, delivery, and service experiences"]},
+    {"query_id": "RET-002", "query": "A post includes another person's private phone number and urges repeated calls.", "expected_source": "orbit_social_content_policy.md", "expected_sections": ["Privacy and personal data", "Harassment and threats"]},
+    {"query_id": "RET-003", "query": "A creator says they received payment to publish a recommendation. What disclosure rule applies?", "expected_source": "orbit_social_content_policy.md", "expected_sections": ["Commercial promotion"]},
+    {"query_id": "RET-004", "query": "A customer wants to cancel an order after fulfillment has started.", "expected_source": "cloudcart_service_terms.md", "expected_sections": ["Order changes and cancellation"]},
+    {"query_id": "RET-005", "query": "A customer reports an account takeover and needs escalation.", "expected_source": "cloudcart_service_terms.md", "expected_sections": ["Account security"]}
+  ]
+}

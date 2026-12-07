@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0",
+  "description": "Generic assessment outcomes for a policy-grounded review workflow.",
+  "labels": [
+    {"id": "POTENTIAL_VIOLATION", "description": "Available evidence may satisfy a retrieved rule; requires human review."},
+    {"id": "LEGITIMATE_CONTENT", "description": "The content is supported as permitted or ordinary feedback under the retrieved material."},
+    {"id": "MIXED_REQUIRES_REVIEW", "description": "The content contains materially different subject matter or competing policy considerations."},
+    {"id": "INSUFFICIENT_EVIDENCE", "description": "The retrieved sources or content do not support a reliable assessment."}
+  ],
+  "constraints": [
+    "Never use a confirmed-violation outcome unless an authorized external decision-maker has made that determination.",
+    "A policy finding must cite a retrieved source and section.",
+    "Evidence excerpts must be exact substrings of the original submitted content.",
+    "Preserve exceptions, qualifiers, scope, and jurisdiction from the source.",
+    "If no relevant source is retrieved, abstain rather than inventing a rule."
+  ]
+}

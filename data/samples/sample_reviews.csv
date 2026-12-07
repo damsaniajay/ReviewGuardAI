@@ -1,0 +1,4 @@
+review_id,product_id,product_title,review_title,review_text,rating,source_platform,review_date,verified_purchase
+R101,P1001,Wireless Headphones,Good product but poor service,"The product is actually good, but the seller was very rude. My delivery was delayed by 10 days, and when I contacted the seller, they refused to refund my money.",1,Sample Platform,2026-10-01,true
+R102,P1002,Water Bottle,Stopped working,"The bottle cap broke after two days and water leaks from it.",1,Sample Platform,2026-10-02,true
+R103,P1003,Phone Stand,Arrived late,"The item works well, but delivery took much longer than expected.",3,Sample Platform,2026-10-03,false
